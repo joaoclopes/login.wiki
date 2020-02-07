@@ -5,9 +5,9 @@ CT001 - Login válido
 Pré-condições: Possuir a ferramenta aberta.
 
 Procedimento:  
-1 - Inserir dados de login válido;
-2 - Clicar no botão "Enviar";
-3 - Aparecer mensagem: "Logado com sucesso".
+1 - Inserir dados de login válido;  
+2 - Clicar no botão "Enviar";  
+3 - Aparecer mensagem: "Logado com sucesso".  
 
 Resultado esperado: Conseguir logar na ferramenta.
 
@@ -22,9 +22,9 @@ CT002 - Login inválido
 Pré-condições: Possuir a ferramenta aberta.
 
 Procedimento:  
-1 - Inserir dados de login inválido;
-2 - Clicar no botão "Enviar";
-3 - Aparecer mensagem: "Você não possui cadastro".
+1 - Inserir dados de login inválido;  
+2 - Clicar no botão "Enviar";  
+3 - Aparecer mensagem: "Você não possui cadastro".  
 
 Resultado esperado: Mensagem para cadastrar-se no sistema.
 
@@ -39,9 +39,9 @@ CT003 - Cadastro com dados válidos
 Pré-condições: Possuir a ferramenta aberta.
 
 Procedimento:  
-1 - Inserir dados de cadastro válidos;
-2 - Clicar no botão "Enviar";
-3 - Aparecer mensagem: "Cadastrado com sucesso".
+1 - Inserir dados de cadastro válidos;  
+2 - Clicar no botão "Enviar";  
+3 - Aparecer mensagem: "Cadastrado com sucesso".  
 
 Resultado esperado: Conseguir se cadastrar na ferramenta.
 
@@ -56,9 +56,9 @@ CT004 - Cadastro inválido
 Pré-condições: Possuir a ferramenta aberta.
 
 Procedimento:  
-1 - Inserir dados de cadastro inválidos;
-2 - Clicar no botão "Enviar";
-3 - Aparecer mensagem: "Dados inválidos, tente novamente".
+1 - Inserir dados de cadastro inválidos;  
+2 - Clicar no botão "Enviar";  
+3 - Aparecer mensagem: "Dados inválidos, tente novamente".  
 
 Resultado esperado: Mensagem de erro no cadastro.
 
